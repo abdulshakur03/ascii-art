@@ -1,0 +1,7 @@
+Program structure:
+main()
+  |- getInputText()
+  |- readBannerFile()
+  |- splitInputLines()
+  |_ printAscii()
+
