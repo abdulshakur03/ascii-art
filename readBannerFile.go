@@ -6,13 +6,16 @@ import (
 )
 
 func readBannerFile(fileName string) ([]string, error) {
-	content, err := os.ReadFile(fileName)
+	data, err := os.ReadFile(fileName)
 
 	if err != nil {
 		return nil, err
 	}
-	readFile := strings.ReplaceAll(string(content), "\r\n", "\n")
-	banner := strings.Split(readFile, "\n")
+
+	content := strings.ReplaceAll(string(data), "\r\n", "\n")
+
+	banner := strings.Split(content, "\n")
 
 	return banner, nil
+
 }
